@@ -1,0 +1,27 @@
+======================================================================
+TRANSFORMER ENGLISH-VIETNAMESE TRANSLATION
+======================================================================
+
+Timestamp: 2026-02-04 17:03:50.622934
+Device: cuda
+
+Hyperparameters:
+  - embed_size: 256
+  - heads: 8
+  - num_layers: 4
+  - forward_expansion: 4
+  - dropout: 0.1
+  - batch_size: 32
+  - learning_rate: 0.0001
+  - max_len: 100
+
+Vocabulary:
+  - English vocab size: 20000
+  - Vietnamese vocab size: 20000
+
+Model:
+  - Total parameters: 22,795,808
+
+Results:
+  - Best validation loss: 2.4833
+  - Test loss: 2.5862
