@@ -1,0 +1,26 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.7.1
+torchvision==0.22.1
+torchaudio==2.7.1
+opencv-python
+numpy
+matplotlib
+Pillow
+tqdm
+scipy
+pandas
+scikit-learn
+wandb
+tensorboard
+onnx
+torchsummary
+datasets
+huggingface_hub
+transformers
+python-dotenv
+wandb
+tensorboard
+torchtext
+nltk
+sacrebleu
+pydensecrf @ git+https://github.com/lucasb-eyer/pydensecrf.git
